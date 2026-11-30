@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.4.1 — Coriolis 4.1.26
+
+* Follows coriolis.io's update to Coriolis 4.1.26: the Corsair's stock Planetary Approach Suite
+  now sits in its restricted slot, as in the game. The rest of the update is coriolis.io's own
+  interface (slot menus, pip controls, translations) and changes no figures.
+
 ## v0.4.0 — in step with coriolis.io
 
 * **Same Coriolis as coriolis.io.** ED Corai now follows the code and data coriolis.io is deployed
